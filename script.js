@@ -10,13 +10,14 @@ for(let r = 0;r < (sizeWidth/squareWidth) * (sizeWidth/squareWidth) ;r++){
     cell.style.width = `${squareWidth}px`;
     cell.style.height = `${squareWidth}px`;
     cell.style.display = "flex";
-    cell.addEventListener("click", function(){
+    cell.addEventListener("mouseover", function(){
             cell.style.backgroundColor = "red";
     })
     container.appendChild(cell);
 }
 btn.addEventListener("click", function(){
-    squareWidth = prompt("Sit pixel size for each square(only numbers)");
+    squareCount = prompt("Sit number of squares for the grid(only numbers)");
+    squareWidth = sizeWidth/squareCount
     container.innerHTML=" ";
     for(let r = 0;r < (sizeWidth/squareWidth) * (sizeWidth/squareWidth) ;r++){
     let cell = document.createElement("div");
